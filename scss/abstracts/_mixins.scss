@@ -1,0 +1,28 @@
+@use 'variables' as *;
+
+// Media Queries
+@mixin respond-to($breakpoint) {
+  @if $breakpoint == mobile {
+    @media (max-width: #{$bp-mobile}) { @content; }
+  } @else if $breakpoint == tablet {
+    @media (max-width: #{$bp-tablet}) { @content; }
+  } @else if $breakpoint == desktop {
+    @media (max-width: #{$bp-desktop}) { @content; }
+  } @else if $breakpoint == large {
+    @media (max-width: #{$bp-large}) { @content; }
+  }
+}
+
+// Flexbox Center
+@mixin flex-center {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+// Responsive Container
+@mixin container {
+  width: 90%;
+  max-width: 1100px;
+  margin: 0 auto;
+}

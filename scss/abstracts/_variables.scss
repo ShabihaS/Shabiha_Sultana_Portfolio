@@ -1,0 +1,38 @@
+// ================================
+// Colour Palette
+// ================================
+
+$color-bg: #f5efeb; // Beige - main background
+$color-surface: #ffffff; // White - cards / sections
+$color-border: #c8d9e6; // Sky Blue - borders
+
+$color-primary: #2f4156; // Navy - primary buttons / highlights
+$color-primary-hover:#567c8d ; // Teal - hover state
+
+$color-text: #2f4156; // Navy - main text
+$color-text-muted: #567c8d; // Teal - secondary text
+
+$color-heading: #2f4156; // Navy - headings
+$color-white: #ffffff;
+
+// Typography
+$font-main:
+  'Inter',
+  -apple-system,
+  BlinkMacSystemFont,
+  'Segoe UI',
+  Roboto,
+  sans-serif;
+$font-mono: 'Fira Code', monospace;
+
+// Breakpoints
+$bp-mobile: 480px;
+$bp-tablet: 768px;
+$bp-desktop: 1024px;
+$bp-large: 1200px;
+
+// Transitions & Radii
+$transition-speed: 0.3s ease;
+$radius-sm: 4px;
+$radius-md: 8px;
+$radius-lg: 12px;

@@ -1,0 +1,48 @@
+@use '../abstracts/variables' as *;
+@use '../abstracts/mixins' as *;
+
+.contact {
+  &__form {
+    max-width: 600px;
+    margin: 0 auto;
+    background: $color-surface;
+    padding: 2.5rem;
+    border-radius: $radius-lg;
+    border: 1px solid $color-border;
+
+    @include respond-to(mobile) {
+      padding: 1.5rem;
+    }
+  }
+
+  &__group {
+    margin-bottom: 1.25rem;
+  }
+
+  &__label {
+    display: block;
+    font-size: 0.85rem;
+    margin-bottom: 0.4rem;
+    color: $color-heading;
+  }
+
+  &__input,
+  &__textarea {
+    width: 100%;
+    padding: 0.75rem 1rem;
+    border-radius: $radius-md;
+    background: $color-bg;
+    border: 1px solid $color-border;
+    color: $color-text;
+    font-size: 0.95rem;
+    transition: border-color $transition-speed;
+
+    &:focus {
+      border-color: $color-primary;
+    }
+  }
+
+  &__textarea {
+    resize: vertical;
+  }
+}

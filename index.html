@@ -1,0 +1,810 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Shabiha | Junior Software Developer</title>
+    <!-- Google Fonts & Font Awesome Icons -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@400;500&family=Inter:wght@300;400;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+    />
+    <!-- Compiled CSS -->
+    <link rel="stylesheet" href="css/main.css" />
+  </head>
+  <body>
+    <!-- Navigation Bar -->
+    <header class="navbar" id="navbar">
+      <div class="container navbar__container">
+        <a href="#hero" class="navbar__logo">&lt;Shabiha /&gt;</a>
+        <button
+          class="navbar__toggle"
+          id="menu-toggle"
+          aria-label="Toggle navigation"
+        >
+          <i class="fa-solid fa-bars"></i>
+        </button>
+        <nav class="navbar__nav" id="nav-menu">
+          <ul class="navbar__list">
+            <li class="navbar__item">
+              <a href="#about" class="navbar__link">About</a>
+            </li>
+            <li class="navbar__item">
+              <a href="#skills" class="navbar__link">Skills</a>
+            </li>
+            <li class="navbar__item">
+              <a href="#projects" class="navbar__link">Projects</a>
+            </li>
+            <li class="navbar__item">
+              <a href="#contact" class="navbar__link">Contact</a>
+            </li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <!-- Hero Section -->
+      <section class="hero" id="hero">
+        <div class="hero__container">
+          <!-- LEFT: TEXT -->
+          <div class="hero__content">
+            <span class="hero__badge">👋 Hello, World!</span>
+
+            <h1 class="hero__title">
+              I'm
+              <span class="hero__highlight" id="animated-name">Shabiha</span>
+            </h1>
+
+            <h2 class="hero__subtitle">Junior Software Developer</h2>
+
+            <p class="hero__description">
+              I build clean, responsive, and user-focused web applications using
+              JavaScript, React, HTML, CSS, and SCSS. I enjoy solving problems
+              through code, learning new technologies, and turning ideas into
+              practical, reliable applications.
+            </p>
+
+            <div class="hero__actions">
+              <a href="#projects" class="btn btn--primary"> View Projects </a>
+
+              <a href="#contact" class="btn btn--outline"> Get In Touch </a>
+            </div>
+          </div>
+
+          <!-- RIGHT: IMAGE -->
+          <div class="hero__image">
+            <div class="hero__image-wrapper" id="hero-image">
+              <img
+                src="assets/images/shabiha.jpg"
+                alt="Shabiha - Junior Software Developer"
+              />
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="about section" id="about">
+        <div class="about__curtain about__curtain--left"></div>
+        <div class="about__curtain about__curtain--right"></div>
+
+        <div class="container">
+          <h2 class="section__title">About Me</h2>
+
+          <div class="about__grid">
+            <div class="about__content">
+              <p>
+                Hi, I'm Shabiha, a Junior Software Developer with a background
+                in Computer Science and hands-on experience building full-stack
+                applications.
+              </p>
+
+              <p>
+                I enjoy turning ideas and problems into clean, practical, and
+                user-friendly solutions. I have experience working with
+                JavaScript, React, HTML, CSS, SCSS, Java, Spring Boot, C#/.NET,
+                REST APIs, and SQL.
+              </p>
+              <p>
+                I'm always learning and improving my development skills through
+                hands-on projects, _nology's software engineering training, and
+                building applications that solve real-world problems.
+              </p>
+
+              <div class="about__info">
+                <div><strong>Location:</strong> Sydney, NSW</div>
+
+                <div>
+                  <strong>Availability:</strong> Open to Junior Software
+                  Developer opportunities
+                </div>
+                <div>
+                  <strong>Work preference:</strong> On-site, Hybrid or Remote
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Skills & Education Section -->
+      <section class="skills section" id="skills">
+        <div class="container">
+          <h2 class="section__title">Skills & Education</h2>
+
+          <p class="section__subtitle">
+            My technical skills and learning journey
+          </p>
+
+          <div class="skills__layout">
+            <!-- Technical Skills -->
+            <div class="skills__card">
+              <h3 class="skills__heading">
+                <i class="fa-solid fa-code"></i>
+                Technical Skills
+              </h3>
+
+              <div class="skills__category">
+                <h4>Frontend</h4>
+
+                <div class="skills__tags">
+                  <span>HTML5</span>
+                  <span>CSS3</span>
+                  <span>SCSS</span>
+                  <span>JavaScript</span>
+                  <span>React</span>
+                  <span>TypeScript</span>
+                  <span>Bootstrap</span>
+                </div>
+              </div>
+
+              <div class="skills__category">
+                <h4>Backend</h4>
+
+                <div class="skills__tags">
+                  <span>Java</span>
+                  <span>Spring Boot</span>
+                  <span>C#</span>
+                  <span>ASP.NET Core</span>
+                  <span>REST APIs</span>
+                  <span>Entity Framework Core</span>
+                </div>
+              </div>
+
+              <div class="skills__category">
+                <h4>Database & Tools</h4>
+
+                <div class="skills__tags">
+                  <span>SQL</span>
+                  <span>MySQL</span>
+                  <span>SQL Server</span>
+                  <span>Git</span>
+                  <span>GitHub</span>
+                  <span>Azure DevOps</span>
+                  <span>Postman</span>
+                </div>
+              </div>
+            </div>
+
+            <!-- Education -->
+            <div class="skills__card">
+              <h3 class="skills__heading">
+                <i class="fa-solid fa-graduation-cap"></i>
+                Education & Professional Development
+              </h3>
+
+              <div class="skills__education-item">
+                <h4>Bachelor of Computer Science</h4>
+                <p>National University of Bangladesh</p>
+              </div>
+
+              <div class="skills__education-item">
+                <h4>Certificate IV in Information Technology (Programming)</h4>
+                <p>TAFE NSW</p>
+                <span>2022</span>
+              </div>
+
+              <div class="skills__education-item">
+                <h4>Software Development Training</h4>
+                <p>_nology</p>
+                <span>2026 – Present</span>
+              </div>
+
+              <div class="skills__education-item">
+                <h4>Introduction to Artificial Intelligence</h4>
+                <p>Institute of Applied Technology</p>
+                <span>2025</span>
+              </div>
+
+              <div class="skills__education-item">
+                <h4>Foundations of Digital Marketing and E-commerce</h4>
+                <p>Google</p>
+                <span>2024</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Projects Section -->
+      <section class="projects section" id="projects">
+        <div class="container">
+          <h2 class="section__title">Featured Projects</h2>
+          <p class="section__subtitle">
+            A selection of projects showcasing my frontend and full-stack
+            development skills.
+          </p>
+          <div class="projects__grid">
+            <!-- Project 1 -->
+
+            <article class="card">
+              <div class="card__image">
+                <img
+                  src="assets/images/Movie-Crud-App.png"
+                  alt="Movie CRUD application"
+                  loading="lazy"
+                />
+
+                <div class="card__overlay">
+                  <button
+                    class="card__overlay-btn"
+                    data-project="movie-crud"
+                    aria-label="View Movie CRUD App project details"
+                  >
+                    <i class="fa-solid fa-expand"></i>
+                    <span>Details</span>
+                  </button>
+
+                  <a
+                    href="https://github.com/ShabihaS/movie-crud-app"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="card__overlay-btn"
+                    aria-label="View Movie CRUD App GitHub repository"
+                  >
+                    <i class="fa-brands fa-github"></i>
+                    <span>Code</span>
+                  </a>
+                </div>
+
+                <div class="card__badges">
+                  <span class="card__badge">Full Stack</span>
+                </div>
+              </div>
+
+              <div class="card__content">
+                <div class="card__tags">
+                  <span class="card__tag">C#</span>
+                  <span class="card__tag">ASP.NET Core</span>
+                  <span class="card__tag">React</span>
+                  <span class="card__tag">SQL Server</span>
+                </div>
+
+                <h3 class="card__title">
+                  <span>Movie CRUD App</span>
+                </h3>
+
+                <p class="card__description">
+                  A full-stack movie management application built with C#,
+                  ASP.NET Core Web API, React, and SQL Server, featuring CRUD
+                  functionality, movie poster uploads, pagination, REST APIs,
+                  and Entity Framework Core.
+                </p>
+
+                <div class="card__footer">
+                  <button class="card__case-study" data-project="movie-crud">
+                    Case Study
+                    <span>→</span>
+                  </button>
+
+                  <div class="card__actions">
+                    <a
+                      href="https://github.com/ShabihaS/movie-crud-app"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      aria-label="View Movie CRUD App GitHub repository"
+                    >
+                      <i class="fa-brands fa-github"></i>
+                    </a>
+                  </div>
+                </div>
+              </div>
+            </article>
+
+            <!-- Project 2 -->
+
+            <article class="card">
+              <div class="card__image">
+                <img
+                  src="assets/images/Employee-Creator.jpg"
+                  alt="Employee Creator application"
+                  loading="lazy"
+                />
+
+                <div class="card__overlay">
+                  <button
+                    class="card__overlay-btn"
+                    data-project="employee-creator"
+                    aria-label="View Employee Creator project details"
+                  >
+                    <i class="fa-solid fa-expand"></i>
+                    <span>Details</span>
+                  </button>
+
+                  <a
+                    href="https://github.com/ShabihaS/employee-creator"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="card__overlay-btn"
+                    aria-label="View Employee Creator GitHub repository"
+                  >
+                    <i class="fa-brands fa-github"></i>
+                    <span>Code</span>
+                  </a>
+                </div>
+
+                <div class="card__badges">
+                  <span class="card__badge">Full Stack</span>
+                </div>
+              </div>
+
+              <div class="card__content">
+                <div class="card__tags">
+                  <span class="card__tag">React</span>
+                  <span class="card__tag">Java</span>
+                  <span class="card__tag">Spring Boot</span>
+                  <span class="card__tag">MySQL</span>
+                </div>
+
+                <h3 class="card__title">
+                  <span>Employee Creator</span>
+                </h3>
+
+                <p class="card__description">
+                  A full-stack employee management application built with Java,
+                  Spring Boot, React, and MySQL, featuring CRUD functionality,
+                  REST APIs, form validation, and database integration.
+                </p>
+
+                <div class="card__footer">
+                  <button
+                    class="card__case-study"
+                    data-project="employee-creator"
+                  >
+                    Case Study
+                    <span>→</span>
+                  </button>
+
+                  <div class="card__actions">
+                    <a
+                      href="https://github.com/ShabihaS/employee-creator"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      aria-label="View Employee Creator GitHub repository"
+                    >
+                      <i class="fa-brands fa-github"></i>
+                    </a>
+                  </div>
+                </div>
+              </div>
+            </article>
+
+            <!-- Project 3 -->
+
+            <article class="card">
+              <div class="card__image">
+                <img
+                  src="assets/images/todo-app.jpg"
+                  alt="Todo application"
+                  loading="lazy"
+                />
+
+                <div class="card__overlay">
+                  <button
+                    class="card__overlay-btn"
+                    data-project="todo"
+                    aria-label="View Todo App project details"
+                  >
+                    <i class="fa-solid fa-expand"></i>
+                    <span>Details</span>
+                  </button>
+
+                  <a
+                    href="https://github.com/ShabihaS/Todo"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="card__overlay-btn"
+                    aria-label="View Todo App GitHub repository"
+                  >
+                    <i class="fa-brands fa-github"></i>
+                    <span>Code</span>
+                  </a>
+                </div>
+
+                <div class="card__badges">
+                  <span class="card__badge">Full Stack</span>
+                </div>
+              </div>
+
+              <div class="card__content">
+                <div class="card__tags">
+                  <span class="card__tag">Java</span>
+                  <span class="card__tag">Spring Boot</span>
+                  <span class="card__tag">React</span>
+                  <span class="card__tag">MySQL</span>
+                </div>
+
+                <h3 class="card__title">
+                  <span>Todo App</span>
+                </h3>
+
+                <p class="card__description">
+                  A full-stack todo application built with Java, Spring Boot,
+                  React, and SQL, featuring category management, category
+                  filtering, REST APIs, CRUD functionality, and archived todos.
+                </p>
+
+                <div class="card__footer">
+                  <button class="card__case-study" data-project="todo">
+                    Case Study
+                    <span>→</span>
+                  </button>
+
+                  <div class="card__actions">
+                    <a
+                      href="https://github.com/ShabihaS/Todo"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      aria-label="View Todo App GitHub repository"
+                    >
+                      <i class="fa-brands fa-github"></i>
+                    </a>
+                  </div>
+                </div>
+              </div>
+            </article>
+
+            <!-- Project 4 -->
+            <article class="card">
+              <!-- Project Image -->
+              <div class="card__image">
+                <img
+                  src="assets/images/google-books.jpg"
+                  alt="Google Books API project"
+                  loading="lazy"
+                />
+
+                <!-- Hover Overlay -->
+                <div class="card__overlay">
+                  <button
+                    class="card__overlay-btn"
+                    data-project="google-books"
+                    aria-label="View Google Books project details"
+                  >
+                    <i class="fa-solid fa-expand"></i>
+                    <span>Details</span>
+                  </button>
+
+                  <a
+                    href="https://github.com/ShabihaS/google-books-search"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="card__overlay-btn"
+                    aria-label="View GitHub repository"
+                  >
+                    <i class="fa-brands fa-github"></i>
+                    <span>Code</span>
+                  </a>
+                </div>
+
+                <!-- Badges -->
+                <div class="card__badges">
+                  <span class="card__badge"> React App</span>
+                </div>
+              </div>
+
+              <!-- Card Content -->
+              <div class="card__content">
+                <!-- Technology Tags -->
+                <div class="card__tags">
+                  <span class="card__tag">React</span>
+                  <span class="card__tag">JavaScript</span>
+                  <span class="card__tag">SCSS</span>
+                  <span class="card__tag">API</span>
+                </div>
+
+                <!-- Title -->
+                <h3 class="card__title">
+                  <span>Google Books API</span>
+                </h3>
+
+                <!-- Description -->
+                <p class="card__description">
+                  A responsive book search application built with React and the
+                  Google Books API. Features include search functionality,
+                  reusable components, loading and error states, and detailed
+                  book information.
+                </p>
+
+                <!-- Footer -->
+                <div class="card__footer">
+                  <button class="card__case-study" data-project="google-books">
+                    Case Study
+                    <span>→</span>
+                  </button>
+
+                  <div class="card__actions">
+                    <a
+                      href="https://github.com/ShabihaS/google-books-search"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      aria-label="GitHub repository"
+                    >
+                      <i class="fa-brands fa-github"></i>
+                    </a>
+
+                    <a
+                      href="#"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      aria-label="Live demo"
+                    >
+                    </a>
+                  </div>
+                </div>
+              </div>
+            </article>
+
+            <!-- Project 5 -->
+
+            <article class="card">
+              <div class="card__image">
+                <img
+                  src="assets/images/morse-code-translator.png"
+                  alt="Morse Code Translator application"
+                  loading="lazy"
+                />
+
+                <div class="card__overlay">
+                  <button
+                    type="button"
+                    class="card__overlay-btn"
+                    data-project="morse-code-translator"
+                    aria-label="View Morse Code Translator project details"
+                  >
+                    <i class="fa-solid fa-expand"></i>
+                    <span>Details</span>
+                  </button>
+
+                  <a
+                    href="https://github.com/ShabihaS/morse-code-translator"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="card__overlay-btn"
+                    aria-label="View Morse Code Translator GitHub repository"
+                  >
+                    <i class="fa-brands fa-github"></i>
+                    <span>Code</span>
+                  </a>
+                </div>
+
+                <div class="card__badges">
+                  <span class="card__badge">Frontend</span>
+                </div>
+              </div>
+
+              <div class="card__content">
+                <div class="card__tags">
+                  <span class="card__tag">JavaScript</span>
+                  <span class="card__tag">HTML5</span>
+                  <span class="card__tag">SCSS</span>
+                  <span class="card__tag">Jest</span>
+                </div>
+
+                <h3 class="card__title">
+                  <span>Morse Code Translator</span>
+                </h3>
+
+                <p class="card__description">
+                  An interactive Morse Code Translator built with JavaScript,
+                  featuring real-time text ↔ Morse conversion, auto-detection,
+                  input validation, responsive UI, and Jest unit testing.
+                </p>
+
+                <div class="card__footer">
+                  <button
+                    type="button"
+                    class="card__case-study"
+                    data-project="morse-code-translator"
+                  >
+                    Case Study
+                    <span>→</span>
+                  </button>
+
+                  <div class="card__actions">
+                    <a
+                      href="https://github.com/ShabihaS/morse-code-translator"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      aria-label="View Morse Code Translator GitHub repository"
+                    >
+                      <i class="fa-brands fa-github"></i>
+                    </a>
+                  </div>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- Project Details Modal -->
+      <div class="project-modal" id="project-modal" aria-hidden="true">
+        <div class="project-modal__overlay"></div>
+
+        <div
+          class="project-modal__content"
+          role="dialog"
+          aria-modal="true"
+          aria-labelledby="project-modal-title"
+        >
+          <!-- Close Button -->
+          <button
+            type="button"
+            class="project-modal__close"
+            id="project-modal-close"
+            aria-label="Close project details"
+          >
+            <i class="fa-solid fa-xmark"></i>
+          </button>
+
+          <!-- Modal Image -->
+          <div class="project-modal__image">
+            <img id="project-modal-image" src="" alt="" />
+          </div>
+
+          <!-- Modal Body -->
+          <div class="project-modal__body">
+            <span
+              class="project-modal__category"
+              id="project-modal-category"
+            ></span>
+
+            <h2 class="project-modal__title" id="project-modal-title"></h2>
+
+            <p
+              class="project-modal__description"
+              id="project-modal-description"
+            ></p>
+
+            <!-- Technologies -->
+            <div class="project-modal__technologies">
+              <h3>Technologies</h3>
+
+              <div id="project-modal-tags"></div>
+            </div>
+
+            <!-- Case Study -->
+            <div class="project-modal__case-study">
+              <h3>Case Study</h3>
+
+              <p id="project-modal-case-study"></p>
+            </div>
+
+            <!-- Links -->
+            <div class="project-modal__links">
+              <a
+                id="project-modal-github"
+                href="#"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn btn--primary"
+              >
+                <i class="fa-brands fa-github"></i>
+                View Code
+              </a>
+
+              <a
+                id="project-modal-live"
+                href="#"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn btn--outline"
+              >
+                <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                Live Demo
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Contact Section -->
+      <section class="contact section" id="contact">
+        <div class="container">
+          <h2 class="section__title">Get In Touch</h2>
+          <p class="section__subtitle">
+            Interested in working together or have any questions?
+          </p>
+
+          <form
+            class="contact__form"
+            id="contact-form"
+            action="https://formspree.io/f/xeebjkgz"
+            method="POST"
+          >
+            <div class="contact__group">
+              <label for="name" class="contact__label">Name</label>
+              <input
+                type="text"
+                id="name"
+                name="name"
+                class="contact__input"
+                placeholder="Your Name"
+                required
+              />
+            </div>
+            <div class="contact__group">
+              <label for="email" class="contact__label">Email</label>
+              <input
+                type="email"
+                id="email"
+                name="email"
+                class="contact__input"
+                placeholder="your.email@example.com"
+                required
+              />
+            </div>
+            <div class="contact__group">
+              <label for="message" class="contact__label">Message</label>
+              <textarea
+                id="message"
+                name="message"
+                class="contact__textarea"
+                rows="5"
+                placeholder="Say hello..."
+                required
+              ></textarea>
+            </div>
+            <button type="submit" class="btn btn--primary btn--block">
+              Send Message
+            </button>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+      <div class="container footer__container">
+        <p class="footer__text">Designed & Built by <strong>Shabiha</strong></p>
+        <div class="footer__socials">
+          <a
+            href="https://github.com/ShabihaS"
+            target="_blank"
+            aria-label="GitHub"
+            ><i class="fa-brands fa-github"></i
+          ></a>
+          <a
+            href="https://www.linkedin.com/in/shabiha/"
+            target="_blank"
+            aria-label="LinkedIn"
+            ><i class="fa-brands fa-linkedin"></i
+          ></a>
+          <a href="mailto:shabiha.sultana@gmx.com" aria-label="Email"
+            ><i class="fa-solid fa-envelope"></i
+          ></a>
+        </div>
+      </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/animejs@4.2.2/dist/bundles/anime.umd.min.js"></script>
+    <script src="js/main.js"></script>
+  </body>
+</html>

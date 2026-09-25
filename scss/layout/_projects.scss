@@ -1,0 +1,64 @@
+@use '../abstracts/variables' as *;
+
+.projects {
+  &__grid {
+    display: grid;
+    grid-template-columns: repeat(6, minmax(0, 1fr));
+    gap: 2rem;
+  }
+
+  // ==========================================
+  // DESKTOP
+  // ==========================================
+
+  &__grid .card {
+    grid-column: span 2;
+    min-width: 0;
+  }
+
+  // Bottom row
+  &__grid .card:nth-child(4) {
+    grid-column: 2 / 4;
+  }
+
+  &__grid .card:nth-child(5) {
+    grid-column: 4 / 6;
+  }
+
+  // ==========================================
+  // TABLET
+  // ==========================================
+
+  @media (max-width: 900px) {
+    &__grid {
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 1.5rem;
+    }
+
+    &__grid .card,
+    &__grid .card:nth-child(4),
+    &__grid .card:nth-child(5) {
+      grid-column: auto;
+      min-width: 0;
+    }
+  }
+
+  // ==========================================
+  // MOBILE
+  // ==========================================
+
+  @media (max-width: 600px) {
+    &__grid {
+      grid-template-columns: minmax(0, 1fr);
+      gap: 1.5rem;
+    }
+
+    &__grid .card,
+    &__grid .card:nth-child(4),
+    &__grid .card:nth-child(5) {
+      grid-column: auto;
+      width: 100%;
+      min-width: 0;
+    }
+  }
+}

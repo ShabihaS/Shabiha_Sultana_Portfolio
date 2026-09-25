@@ -1,0 +1,119 @@
+@use '../abstracts/variables' as *;
+@use '../abstracts/mixins' as *;
+
+.about {
+  position: relative;
+  overflow: hidden;
+  isolation: isolate;
+  background: $color-primary;
+
+  // ==========================================
+  // WHITE CURTAIN
+  // ==========================================
+
+  &__curtain {
+    position: absolute;
+    top: 0;
+    bottom: 0;
+    width: 50%;
+    background: $color-white;
+    z-index: 20;
+    pointer-events: none;
+
+    &--left {
+      left: 0;
+
+      clip-path: polygon(
+        0 0,
+        100% 0,
+        90% 10%,
+        100% 20%,
+        90% 30%,
+        100% 40%,
+        90% 50%,
+        100% 60%,
+        90% 70%,
+        100% 80%,
+        90% 90%,
+        100% 100%,
+        0 100%
+      );
+    }
+
+    &--right {
+      right: 0;
+
+      clip-path: polygon(
+        0 0,
+        100% 0,
+        100% 100%,
+        0 100%,
+        10% 90%,
+        0 80%,
+        10% 70%,
+        0 60%,
+        10% 50%,
+        0 40%,
+        10% 30%,
+        0 20%,
+        10% 10%
+      );
+    }
+  }
+
+  // ==========================================
+  // CENTER ABOUT CONTENT
+  // ==========================================
+
+  &__grid {
+    position: relative;
+    z-index: 1;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+
+  &__content {
+    width: 100%;
+    max-width: 800px;
+    margin: 0 auto;
+    text-align: center;
+  }
+
+  &__content p {
+    margin-bottom: 1.25rem;
+    color: $color-white;
+    line-height: 1.7;
+  }
+
+  &__info {
+    margin-top: 1.5rem;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 0.5rem;
+    font-size: 0.95rem;
+    color: $color-white;
+
+    strong {
+      color: $color-white;
+    }
+  }
+
+  // ==========================================
+  // WHITE TITLE & SUBTITLE
+  // ==========================================
+
+  .section__title {
+    color: $color-white;
+
+    &::after {
+      background: $color-white;
+    }
+  }
+
+  .section__subtitle {
+    color: $color-white;
+  }
+}

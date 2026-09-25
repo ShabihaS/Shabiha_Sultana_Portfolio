@@ -1,0 +1,365 @@
+@use '../abstracts/variables' as *;
+
+.card {
+  background-color: $color-surface;
+  border: 1px solid $color-border;
+  border-radius: $radius-lg;
+
+  overflow: hidden;
+
+  display: flex;
+  flex-direction: column;
+
+  transition:
+    transform $transition-speed,
+    border-color $transition-speed,
+    box-shadow $transition-speed;
+
+  &:hover {
+    transform: translateY(-5px);
+    border-color: rgba($color-primary, 0.7);
+
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.25);
+
+    .card__image img {
+      transform: scale(1.05);
+    }
+
+    .card__overlay {
+      opacity: 1;
+      visibility: visible;
+    }
+
+    .card__title {
+      color: $color-primary;
+
+      i {
+        transform: translate(2px, -2px);
+      }
+    }
+  }
+
+  // =====================================
+  // PROJECT IMAGE
+  // =====================================
+
+  &__image {
+    position: relative;
+
+    width: 100%;
+    aspect-ratio: 16 / 9;
+
+    overflow: hidden;
+
+    background-color: $color-bg;
+
+    img {
+      width: 100%;
+      height: 100%;
+
+      object-fit: cover;
+      object-position: center;
+
+      display: block;
+
+      transition: transform 0.5s ease;
+    }
+  }
+
+  // =====================================
+  // HOVER OVERLAY
+  // =====================================
+
+  &__overlay {
+    position: absolute;
+    inset: 0;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    gap: 0.75rem;
+
+    background: rgba(0, 0, 0, 0.55);
+
+    opacity: 0;
+    visibility: hidden;
+
+    transition:
+      opacity 0.3s ease,
+      visibility 0.3s ease;
+  }
+
+  // =====================================
+  // OVERLAY BUTTON
+  // =====================================
+
+  &__overlay-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.4rem;
+
+    padding: 0.65rem 0.85rem;
+
+    border: none;
+    border-radius: $radius-md;
+
+    background: rgba(255, 255, 255, 0.92);
+
+    color: #111827;
+
+    font-size: 0.75rem;
+    font-weight: 600;
+
+    text-decoration: none;
+
+    cursor: pointer;
+
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+
+    transition:
+      transform $transition-speed,
+      background-color $transition-speed;
+
+    &:hover {
+      transform: scale(1.05);
+      background-color: $color-white;
+    }
+
+    i {
+      font-size: 0.8rem;
+    }
+  }
+
+  // =====================================
+  // BADGES
+  // =====================================
+
+  &__badges {
+    position: absolute;
+
+    top: 0.75rem;
+    left: 0.75rem;
+
+    display: flex;
+    gap: 0.5rem;
+
+    flex-wrap: wrap;
+  }
+
+  &__badge {
+    display: inline-flex;
+    align-items: center;
+
+    padding: 0.25rem 0.55rem;
+
+    border-radius: $radius-sm;
+
+    background: rgba(13, 17, 23, 0.85);
+
+    color: $color-white;
+
+    font-family: $font-mono;
+
+    font-size: 0.65rem;
+
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+
+    backdrop-filter: blur(4px);
+
+    &--featured {
+      background: rgba($color-primary, 0.9);
+      color: #ffffff;
+    }
+  }
+
+  // =====================================
+  // CONTENT
+  // =====================================
+
+  &__content {
+    padding: 1.5rem;
+
+    display: flex;
+    flex-direction: column;
+
+    flex: 1;
+  }
+
+  // =====================================
+  // TECHNOLOGY TAGS
+  // =====================================
+
+  &__tags {
+    display: flex;
+    flex-wrap: wrap;
+
+    gap: 0.4rem;
+
+    margin-bottom: 0.9rem;
+  }
+
+  &__tag {
+    display: inline-block;
+
+    padding: 0.25rem 0.55rem;
+
+    border-radius: $radius-sm;
+
+    background: rgba($color-primary, 0.1);
+
+    color: $color-primary;
+
+    font-family: $font-mono;
+
+    font-size: 0.68rem;
+  }
+
+  // =====================================
+  // TITLE
+  // =====================================
+
+  &__title {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    gap: 0.75rem;
+
+    margin-bottom: 0.6rem;
+
+    font-size: 1.2rem;
+    font-weight: 700;
+
+    color: $color-heading;
+
+    cursor: pointer;
+
+    transition: color $transition-speed;
+
+    i {
+      flex-shrink: 0;
+
+      color: $color-text-muted;
+
+      font-size: 0.85rem;
+
+      transition:
+        transform $transition-speed,
+        color $transition-speed;
+    }
+  }
+
+  // =====================================
+  // DESCRIPTION
+  // =====================================
+
+  &__description {
+    color: $color-text-muted;
+
+    font-size: 0.88rem;
+
+    line-height: 1.7;
+
+    margin-bottom: 1.5rem;
+
+    display: -webkit-box;
+    -webkit-line-clamp: 2;
+    line-clamp: 2;
+    -webkit-box-orient: vertical;
+
+    overflow: hidden;
+  }
+
+  // =====================================
+  // FOOTER
+  // =====================================
+
+  &__footer {
+    margin-top: auto;
+
+    padding-top: 1rem;
+
+    border-top: 1px solid $color-border;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+  }
+
+  // =====================================
+  // CASE STUDY
+  // =====================================
+
+  &__case-study {
+    display: inline-flex;
+    align-items: center;
+
+    gap: 0.35rem;
+
+    padding: 0;
+
+    border: none;
+
+    background: transparent;
+
+    color: $color-primary;
+
+    font-size: 0.78rem;
+    font-weight: 600;
+
+    cursor: pointer;
+
+    &:hover {
+      text-decoration: underline;
+    }
+
+    span {
+      transition: transform $transition-speed;
+    }
+
+    &:hover span {
+      transform: translateX(3px);
+    }
+  }
+
+  // =====================================
+  // GITHUB / LIVE LINKS
+  // =====================================
+
+  &__actions {
+    display: flex;
+    align-items: center;
+
+    gap: 0.35rem;
+
+    a {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+
+      width: 32px;
+      height: 32px;
+
+      border-radius: $radius-md;
+
+      color: $color-text-muted;
+
+      text-decoration: none;
+
+      transition:
+        color $transition-speed,
+        background-color $transition-speed;
+
+      &:hover {
+        color: $color-primary;
+        background-color: rgba($color-primary, 0.1);
+      }
+
+      i {
+        font-size: 0.9rem;
+      }
+    }
+  }
+}
