@@ -677,7 +677,77 @@ const projects = {
     live:
       '#'
 
+  },
+
+  'codixa': {
+    title: 'Codixa – Business Website',
+    category: 'Business Website',
+    image: 'assets/images/codixa-website.jpg',
+
+    description:
+      'A business website developed and deployed for Codixa using React, JavaScript, HTML5 and CSS3.',
+
+    technologies: [
+      'React',
+      'JavaScript',
+      'HTML5',
+      'CSS3',
+      'Google AI Studio'
+    ],
+
+    caseStudy:
+      'Used Google AI Studio to assist with initial code generation, then reviewed, refined and customised the website. Worked on the frontend, responsive layouts, styling and website deployment.',
+
+    github: null,
+    live: 'https://codixa.com.au/'
+  },
+
+  'miah-homes': {
+    title: 'Miah Homes – Construction Website',
+    category: 'Business Website',
+    image: 'assets/images/miah-homes-website.jpg',
+
+    description:
+      'A business website developed and deployed for Miah Homes, a residential construction business.',
+
+    technologies: [
+      'React',
+      'JavaScript',
+      'HTML5',
+      'CSS3',
+      'Google AI Studio'
+    ],
+
+    caseStudy:
+      'Used Google AI Studio to assist with initial code generation, followed by reviewing, refining and customising the website to suit the business requirements. Worked on the frontend presentation and deployment.',
+
+    github: null,
+    live: 'https://miahhomes.com.au/'
+  },
+
+  'syfan-excavators': {
+    title: 'Syfan Excavators – Business Website',
+    category: 'Business Website',
+    image: 'assets/images/syfan-website.jpg',
+
+    description:
+      'A business website developed and deployed for Syfan Excavators, an excavation and construction business.',
+
+    technologies: [
+      'React',
+      'JavaScript',
+      'HTML5',
+      'CSS3',
+      'Google AI Studio'
+    ],
+
+    caseStudy:
+      'Used Google AI Studio to assist with initial code generation, then reviewed, refined and customised the website. Worked on the frontend presentation and deployment.',
+
+    github: null,
+    live: 'https://syfan.com.au/'
   }
+
 
 };
 
@@ -753,7 +823,12 @@ const projects = {
 
 
     // GitHub
-    modalGithub.href = project.github;
+    if (project.github) {
+  modalGithub.href = project.github;
+  modalGithub.style.display = 'inline-flex';
+} else {
+  modalGithub.style.display = 'none';
+}
 
 
     // Live Demo
